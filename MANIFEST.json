@@ -1,0 +1,13 @@
+{
+ "schema": "cain42.study.manifest.v1",
+ "study": "ksr7b",
+ "files": {
+  "KSR7B_FREEZE.json": "01e8a1db6cbdd8df0d39c142747c277cb7e9f6b7b4b000d3fd5edbecc45148f0",
+  "KSR7B_SEALED_RESULTS.json": "c15ec4b65e377df509b7b5fbaa4bb6313186318d687a5453e2a8ec448b335169",
+  "KSR7B_MODEL_PROBE.json": "10c5f5953c33d6fab294539cb0ed7d05d16df37d224ebe8b6c8a7f5af3f4594a",
+  "KSR7B_PREREGISTRATION.json": "07b40c5507ce3966bd7c7d7ff361d85893227aa25d6d126f648f86346201b241",
+  "SALTS.json": "de8e9ee806a588b4a0b0fd3b0d97c865815f8345ce64f0754d14f87cd9cbad71",
+  "KSR7B_DEVIATIONS.json": "c4c822cc088fd5fdfb6a1294632a45a500dda622b7ab5ecd7b1ac82b82724399"
+ },
+ "count": 6
+}
